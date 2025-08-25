@@ -1,0 +1,114 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  /* font-family: Arial, sans-serif; */
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  position: relative;
+  overflow: hidden;
+  background: #fff;
+}
+
+body::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: url(../images/background.png) no-repeat center center/cover;
+  opacity: 0.2; /* softer background */
+  z-index: -1;
+}
+
+.container {
+  background: #fff;
+  padding: 40px;
+  width: 100%;
+  height: 98%;
+  max-width: 450px;
+  text-align: center;
+  border-radius: 14px;
+  /* border: 8px solid #222;  */
+}
+
+/* Logo section */
+.logo img {
+  width: 100%;        /* full width of container */
+  max-width: 250px;   /* limit so it doesn’t get too huge */
+  height: auto;       /* keep original proportions */
+  margin-bottom: 20px;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+.logo h2 {
+  font-size: 18px;
+  letter-spacing: 2px;
+  font-weight: bold;
+}
+.logo p {
+  font-size: 11px;
+  letter-spacing: 2px;
+  margin-bottom: 20px;
+}
+
+/* Title */
+.title {
+  font-size: 20px;
+  font-weight: lighter;
+  margin: 20px 0;
+  font-family: 'Baloo Bhaina';
+}
+
+/* Input fields */
+form{
+    height: 60vh;
+    /* background-color: #000; */
+}
+form label {
+  display: block;
+  text-align: left;
+  font-weight: lighter;
+  margin: 10px 0 3px;
+  font-family: 'Baloo Bhaina';
+}
+
+form input[type="email"],
+form input[type="password"] {
+  width: 100%;
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  background: #ddd;
+  margin-bottom: 10px;
+  font-size: 12px;
+}
+
+
+
+.btn:hover {
+  opacity: 0.8;
+}
+
+form .next {
+  background: #000;
+  color: #fff;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  width: 35%;
+  margin: auto;
+  font-weight: lighter;
+  display: block;
+  font-size: 13px;
+  font-family: 'Baloo Bhaina';
+  padding: 5px 0px;
+  margin-top: 30px;
+} 
